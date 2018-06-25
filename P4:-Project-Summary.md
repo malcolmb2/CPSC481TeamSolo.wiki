@@ -1,13 +1,15 @@
-Team Solo Summary Report
+**Team Solo Summary Report**
+
+
 Malcolm Brown
 
-Introduction
+**Introduction**
 
 
 As a one-man team, I encountered a unique challenge in that I had to adjust the scope of my project such that it was realistically completable by only a single person, while still applying the methodology and design work taught in the course, which is most effectively done by teams of people. As a result, my project had to be simpler in terms of features and functionality, but still have the capacity to showcase the imparted design techniques. 
 
  
-Design Problem
+**Design Problem**
 
 
 Often, university students find themselves with excessive amounts of spare time. This tends to be the result of unlucky course scheduling, sometimes out of the hands of the students in question. Sometimes there can be things for those students to do, such as studying for exams or working on projects, but too often, they find themselves bored with little to do to pass the time. The design problem I am choosing to tackle is to come up with a way to match bored individuals with extra time on their hands together, so that they can more enjoyably spend their excess time. To this end, I have decided on a phone app to facilitate this, built on the assumption that nearly all university students have a smartphone capable of running such apps.
@@ -18,17 +20,17 @@ Ultimately, I believe that this this problem is one faced by many university stu
 
 
 
-User Research and Findings
+**User Research and Findings**
 
 
 Due to the circumstances of this project, this section is currently incomplete. It will be updated soon.
 
-Design and Justification
+**Design and Justification**
 
 
 Due to the circumstances of this project, this section is currently incomplete. It will be updated soon.
 
-Heuristic Evaluation and Findings
+**Heuristic Evaluation and Findings**
 
 
 After completing the high-fidelity prototype, the next step was to examine it with Heuristic Evaluation. This is an important step, as it allows the designers to see which aspects of design their prototype is strong or weak in. More importantly, it can be done by the designer alone and does not require outside testing, just a thorough application of the design heuristics. I will examine each heuristic in order and evaluate the hi-fi prototype’s design.
@@ -65,7 +67,7 @@ The tenth heuristic is “Help and Documentation.” The prototype handles both 
 Overall this build of the prototype addresses most of the heuristics. Some, such as heuristic #1, #9, and #10 don’t apply very strongly to this version of the prototype since it only contains the interface. I would say that it most strongly passes heuristic #8 in its minimalist design approach. Areas that could be improved based on the heuristics is allowing users to backpedal on previously made “hangout” choices more easily. Additionally, when Adobe XD updates the iOS UI support, a future prototype could make use of even more recognizable icons to improve the user experience. An additional warning/confirmation notice could also be added to the log-out button to prevent accidentally being kicked out to the log-in screen. Another option would be to remove the log-in screen altogether and simply base the apps accounts off the phone locally. 
 
 
-Usability Testing and Findings
+**Usability Testing and Findings**
 
 
 The goal of this late-stage usability testing is to take the previously developed high fidelity prototype and test its design capabilities using real users. This will highlight both areas of good design and areas that still need improvement in the final iteration. The target audience for the app being prototyped is university students and as such I decided that it was best for the test users to be students as well. Ultimately, I decided to use my current roommates as my test users. Each of them are university students with different major fields of study spanning different degrees of technological literacy. I felt that this small but diverse group would best capture the target audience and yield the greatest external validity. I acknowledge that there exists a bias as I consider them to be my friends, that they might not truthfully report on any negative experiences they encounter. To alleviate this, I told each of them beforehand that my goal was to find the areas of design that need to be improved. This way any attempts to be a “good participant” would instead yield more negative feedback, not less, hopefully reducing the influence of the bias. 
@@ -86,13 +88,13 @@ There were a few interesting discoveries of note about the hi-fi prototype that 
 After examining the feedback from the usability testing, the following changes were made in the next iteration of the prototype. A switch button was added to the sandwich menu at the top which would allow the user to indicate if they would prefer to stay where they are in the event of a match or if they are fine with moving to the other user’s location. I also expanded the profile photo functionality so that when you change your profile photo it will remain using that new photo for the rest of that instance of the prototype, even if the user logs out and logs back in. Finally, I removed the button functionality from the profile photo in the sandwich menu, so that users won’t accidentally be sent to the change profile photo section of the prototype by accident.
 
 
-Recommendations for Next Iteration of Design
+**Recommendations for Next Iteration of Design**
 
 
 I believe that the current iteration of the high-fidelity prototype in Adobe XD is about as far as it can reasonably go. Future iterations will likely need to begin developing functionality to the system that can’t be mimicked in XD. Therefore, the next prototype will likely have to be build in a different program, importing the assets from Adobe XD. Once that is done, the potential for more changes to the interface can be made to make it more and more like the final product. The first addition to the prototype that I would like to see added is functional text boxes. This would allow for features like editing profile names and descriptions to more accurately represent the functionality that users will expect. It also means that text boxes that are supposed to contain large amounts of text, such as the Terms & Conditions section can be scrolled through like a real text box. The next iteration could also look at maintaining a list of user accounts so that users could sign in with unique credentials and create new accounts that persist over the instance of the prototype. The next iteration could also try and expand on the profile photo feature by allowing for the user to import photos to simulate reading them off a phone. Additionally, a pool of fake users could be added to the prototype, allowing it to randomly generate the states of the fake users, to better simulate the randomness of people you would find with the app at any given time of day. Perhaps even some features seen in other matchmaking apps could be included, such as “super likes” or perhaps a favorites list that can automatically try and match with if you know that person is someone you like hanging out with. 
 
 
-Conclusion
+**Conclusion**
 
 
 In conclusion, I have found that this design prototyping project has succeeded in solving the initial design problem. Not only was it manageable in scope to be completed by a one-man team, but I believe that the design is an adequate solution to university student boredom. The casual nature of the apps intended use allowed for the design to remain focussed and minimalistic. Ultimately, this meant that the design could be feature-light, increasing the prototype’s learnability, memorability, and error-prevention. While the design space has room to grow, and more quality of life features could be implemented to increase user satisfaction, I believe that the prototype represents an elegant solution to the initial design problem.
